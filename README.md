@@ -15,6 +15,8 @@ Rust and Python reader for timsTOF `.d/` (TDF) acquisition bundles -
 the SQLite `analysis.tdf` metadata file and the `analysis.tdf_bin`
 binary frame stream. Runs on Linux, macOS, and Windows.
 
+If OpenTimsTDF is useful to you, starring the repo helps other people find it.
+
 Documentation: [sigilweaver.app/opentimstdf/docs](https://sigilweaver.app/opentimstdf/docs)
 
 ## Install
