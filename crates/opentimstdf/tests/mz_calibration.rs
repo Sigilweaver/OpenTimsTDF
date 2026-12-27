@@ -135,7 +135,11 @@ fn centroid(profile: &HashMap<u32, f64>, tof_guess: f64) -> Option<f64> {
             total += v;
         }
     }
-    (total > 0.0).then(|| weighted / total)
+    if total > 0.0 {
+        Some(weighted / total)
+    } else {
+        None
+    }
 }
 
 fn median(v: &mut [f64]) -> f64 {
