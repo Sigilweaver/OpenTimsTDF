@@ -62,7 +62,7 @@ Before and after, one PASEF MS2 record (peak arrays elided):
   (`MzAcqRangeLower` to `MzAcqRangeUpper`). Core 3 wrote each spectrum's
   observed m/z range there, which is not the instrument's scan window. It
   does not bound the peaks: observed m/z can exceed it by up to 5.0 on either
-  side (see Known issues in the README for the public counts).
+  side (see `KNOWN_ISSUES.md` for the public counts).
 - Spectra with no peaks carry the user parameter
   `openmassspec: warning empty_spectrum` and no base peak or observed m/z
   range (3.0 wrote a base peak and range of 0.0 and no flag).
@@ -72,4 +72,4 @@ Before and after, one PASEF MS2 record (peak arrays elided):
 - The strict checks in Core's writer (unknown scan mode, collision energy
   with no unit, unsorted or NaN m/z, MS level 0, dangling precursor
   `spectrumRef`) apply. This reader states scan mode and unit, so only the
-  dangling reference can occur; see Known issues in the README.
+  dangling reference can occur; see `KNOWN_ISSUES.md`.
